@@ -1,13 +1,24 @@
 <x-layout>
     <x-slot:title>{{ $title }}</x-slot:title>
     <x-slot:header>
-        <main class="md:gap 20 bg-primary-100 px-5 py-8 md:p-10 md:px-20 md:py-12">
-            <div class="gap-3 py-20 md:mx-auto md:text-left">
-                <h1 class="flex items-center justify-center text-3xl font-bold md:text-3xl">Selamat Datang di indoweb
+        <main class="md:gap-20 bg-primary-100 px-5 py-8 md:p-10">
+            <div class="md:flex md:items-center">
+            <div class="flex flex-col gap-3 py-20 items-start md:mx-auto md:w-9/12">
+                <div class="flex flex-col gap-3 md:w-8/12">
+                <h1 class="text-3xl font-bold md:text-6xl">Waktunya Ngopi Bareng Seduhin
                 </h1>
-                <p class="flex items-center justify-center">Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Quisquam, consequatur. Doloribus, quibusdam. Molestias molestiae, accusantium. Doloribus, quibusdam.
+                <p class="text-base font-light text-gray-800">Nikmati momen terbaikmu bersama secangkir kopi racikan Seduhin — dibuat dari biji kopi pilihan, diseduh dengan cinta, dan siap menemani setiap langkah harimu. Dari aroma pertama sampai tegukan terakhir, biarkan Seduhin jadi teman ceritamu hari ini
                 </p>
+                <div class="flex gap-3 flex-col md:flex-row w-full text-center">
+                    <a class="px-6 py-3 bg-primary-500 text-white font-bold hover:bg-white rounded-lg hover:text-primary-500 transition-all duration-300" href="/product">Pesan Sekarang</a>
+                    <a class="px-6 py-3 bg-white text-primary-500 font-bold border border-primary-500 hover:bg-primary-500 rounded-lg hover:text-white transition-all duration-300" href="/about">Lihat Selengkapnya</a>
+                </div>
+                </div>
+            </div>
+            <div class="pt-20 pb-10 justify-end hidden md:flex">
+                <img src="{{ asset('img/coffe.webp') }}" alt="Ilustrasi Kopi" width="400" height="400"
+                    loading="lazy" style="border-radius: 10px; object-fit: cover;">
+            </div>
             </div>
 
         </main>
@@ -73,6 +84,37 @@
             <a class="bg-primary-600 hover:bg-primary-700 flex h-11 items-center justify-center rounded-full px-5 text-white transition-all duration-300"
                 href="/product">Lihat lainnya
             </a>
+        </div>
+        <div class="flex flex-col gap-3 mt-20">
+            <h1 class="text-xl text-start md:text-3xl text-primary-500">Kata Customer Kami</h1>
+            <div class="flex flex-col gap-3 items-start md:mx-auto md:w-full md:flex-row md:gap-5">
+                <div class="flex flex-col gap-2 p-5 border hover:bg-white transition-colors border-gray-200 rounded-lg">
+                    <div class="flex flex-row gap-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" data-slot="icon" class="w-4 h-4 text-yellow-500"><path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" data-slot="icon" class="w-4 h-4 text-yellow-500"><path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" data-slot="icon" class="w-4 h-4 text-yellow-500"><path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" data-slot="icon" class="w-4 h-4 text-yellow-500"><path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" data-slot="icon" class="w-4 h-4 text-yellow-500"><path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd"></path></svg>
+                    </div>
+                        <h2 class="text-lg font-bold text-primary-500 flex flex-row gap-2 items-center">yanto
+                        <div class="flex justify-center items-center w-[16px] h-[16px] bg-green-500 rounded-full shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check w-3 h-3 text-white"><path d="M20 6 9 17l-5-5"></path></svg></div>
+                        </h2>
+                        <p class="text-gray-500 text-base italic">"kopinya enak rasanya pas diminum bisa bikin semangat dan santai"</p>
+                </div>
+                <div class="flex flex-col gap-2 p-5 border hover:bg-white transition-colors border-gray-200 rounded-lg">
+                    <div class="flex flex-row gap-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" data-slot="icon" class="w-4 h-4 text-yellow-500"><path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" data-slot="icon" class="w-4 h-4 text-yellow-500"><path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" data-slot="icon" class="w-4 h-4 text-yellow-500"><path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" data-slot="icon" class="w-4 h-4 text-yellow-500"><path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" data-slot="icon" class="w-4 h-4 text-yellow-500"><path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd"></path></svg>
+                    </div>
+                        <h2 class="text-lg font-bold text-primary-500 flex flex-row gap-2 items-center">Alex
+                        <div class="flex justify-center items-center w-[16px] h-[16px] bg-green-500 rounded-full shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check w-3 h-3 text-white"><path d="M20 6 9 17l-5-5"></path></svg></div>
+                        </h2>
+                        <p class="text-gray-500 text-base italic">"Rasa kopi yang enak rasanya pas diminum bisa bikin semangat dan santai"</p>
+                </div>
+            </div>
         </div>
     </div>
 </x-layout>
